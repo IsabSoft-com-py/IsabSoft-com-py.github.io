@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IsabSoft — Soluciones Oportunas para Empresas que Crecen</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+:root{
+  --navy:#0E2444; --blue:#1B5FAE; --blue-light:#4FA3E3;
+  --green:#22A65A; --gold:#F4A900; --white:#fff;
+  --light:#F0F4FA; --text:#101828; --muted:#475569;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Inter',sans-serif;background:var(--white);color:var(--text);}
+
+/* NAV */
+nav{
+  background:var(--navy);
+  padding:16px 32px;
+  display:flex;align-items:center;justify-content:space-between;
+  position:sticky;top:0;z-index:100;
+}
+.logo{font-family:'Sora',sans-serif;font-weight:800;font-size:22px;color:var(--white);}
+.logo span{color:var(--blue-light);}
+.nav-links{display:flex;gap:24px;align-items:center;}
+.nav-links a{color:#93A9C4;text-decoration:none;font-size:14px;font-weight:500;}
+.nav-cta{
+  background:var(--gold);color:#3A2400;
+  font-family:'Sora',sans-serif;font-weight:700;
+  font-size:14px;padding:10px 20px;border-radius:8px;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero{
+  background:linear-gradient(160deg,#081326 0%,var(--navy) 60%,#0A1D38 100%);
+  padding:80px 32px 100px;
+  text-align:center;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;top:-100px;right:-100px;
+  width:500px;height:500px;border-radius:50%;
+  background:radial-gradient(circle,rgba(79,163,227,0.15),transparent 70%);
+}
+.hero-badge{
+  display:inline-block;
+  background:rgba(74,222,128,0.15);border:1px solid rgba(74,222,128,0.4);
+  color:#4ade80;font-size:12px;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;padding:6px 18px;border-radius:99px;
+  margin-bottom:24px;
+}
+.hero h1{
+  font-family:'Sora',sans-serif;font-weight:800;
+  font-size:clamp(32px,5vw,56px);color:var(--white);
+  line-height:1.1;letter-spacing:-.02em;margin-bottom:16px;
+}
+.hero h1 span{color:var(--blue-light);}
+.hero p{
+  font-size:18px;color:#C7D6E8;max-width:600px;
+  margin:0 auto 40px;line-height:1.7;
+}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.btn-wa{
+  display:inline-flex;align-items:center;gap:10px;
+  background:#25D366;color:var(--white);
+  font-family:'Sora',sans-serif;font-weight:700;
+  font-size:16px;padding:16px 32px;border-radius:12px;
+  text-decoration:none;
+}
+.btn-demo{
+  display:inline-flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);
+  color:var(--white);font-family:'Sora',sans-serif;font-weight:600;
+  font-size:16px;padding:16px 32px;border-radius:12px;
+  text-decoration:none;
+}
+
+/* PRODUCTS */
+.products{padding:80px 32px;background:var(--light);}
+.section-label{
+  font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--blue);font-weight:600;text-align:center;margin-bottom:12px;
+}
+.section-title{
+  font-family:'Sora',sans-serif;font-weight:800;
+  font-size:clamp(24px,3vw,36px);text-align:center;
+  color:var(--text);margin-bottom:48px;
+}
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:24px;max-width:1000px;margin:0 auto;
+}
+.card{
+  background:var(--white);border-radius:16px;
+  padding:28px 24px;
+  border-top:4px solid var(--c,var(--blue));
+  box-shadow:0 4px 24px rgba(14,36,68,0.08);
+}
+.card-icon{font-size:32px;margin-bottom:16px;}
+.card h3{font-family:'Sora',sans-serif;font-weight:700;font-size:18px;margin-bottom:8px;}
+.card p{font-size:14px;color:var(--muted);line-height:1.6;}
+.card-tag{
+  display:inline-block;margin-top:14px;
+  font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  padding:4px 12px;border-radius:99px;
+  background:rgba(27,95,174,0.1);color:var(--blue);
+}
+
+/* TRUST */
+.trust{padding:60px 32px;text-align:center;background:var(--white);}
+.trust-items{
+  display:flex;gap:40px;justify-content:center;flex-wrap:wrap;
+  max-width:800px;margin:32px auto 0;
+}
+.trust-item{text-align:center;}
+.trust-num{
+  font-family:'Sora',sans-serif;font-weight:800;
+  font-size:40px;color:var(--blue);
+}
+.trust-item p{font-size:14px;color:var(--muted);margin-top:4px;}
+
+/* CONTACT */
+.contact{
+  background:linear-gradient(135deg,var(--navy) 0%,#081326 100%);
+  padding:80px 32px;text-align:center;
+}
+.contact h2{
+  font-family:'Sora',sans-serif;font-weight:800;
+  font-size:clamp(24px,3vw,36px);color:var(--white);margin-bottom:12px;
+}
+.contact p{color:#93A9C4;font-size:16px;margin-bottom:40px;}
+.contact-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.btn-contact{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'Sora',sans-serif;font-weight:700;
+  font-size:15px;padding:14px 28px;border-radius:12px;
+  text-decoration:none;
+}
+.btn-fb{background:#1877F2;color:var(--white);}
+.btn-phone{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:var(--white);}
+.btn-mail{background:var(--gold);color:#3A2400;}
+
+/* FOOTER */
+footer{
+  background:#050D1A;padding:24px 32px;
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
+}
+footer .logo{font-size:18px;}
+footer p{font-size:12px;color:#475569;}
+
+@media(max-width:600px){
+  nav .nav-links{display:none;}
+  .hero{padding:60px 20px 80px;}
+  .hero-btns{flex-direction:column;align-items:center;}
+  .contact-links{flex-direction:column;align-items:center;}
+  footer{justify-content:center;text-align:center;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Isab<span>Soft</span></div>
+  <div class="nav-links">
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Contacto</a>
+    <a href="https://carcoragu.github.io/gestfact-demo/" target="_blank">Demo</a>
+  </div>
+  <a class="nav-cta" href="https://wa.me/595981153477" target="_blank">📲 WhatsApp</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">🇵🇾 Software para empresas paraguayas</div>
+  <h1>Soluciones <span>oportunas</span><br>para empresas que crecen</h1>
+  <p>Gestión de talleres, factura electrónica, app móvil y más. Todo integrado, sin complicaciones.</p>
+  <div class="hero-btns">
+    <a class="btn-wa" href="https://wa.me/595981153477" target="_blank">
+      💬 Escribinos al WhatsApp
+    </a>
+    <a class="btn-demo" href="https://carcoragu.github.io/gestfact-demo/" target="_blank">
+      Ver demo →
+    </a>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="productos">
+  <div class="section-label">Nuestros productos</div>
+  <div class="section-title">Todo lo que tu negocio necesita</div>
+  <div class="cards">
+
+    <div class="card" style="--c:#1B5FAE;">
+      <div class="card-icon">🔧</div>
+      <h3>GestFact</h3>
+      <p>Sistema de gestión para talleres mecánicos. Órdenes, presupuestos, clientes, facturación y más. Funciona sin internet.</p>
+      <span class="card-tag">Talleres</span>
+    </div>
+
+    <div class="card" style="--c:#22A65A;">
+      <div class="card-icon">🧾</div>
+      <h3>IsabFE</h3>
+      <p>Factura Electrónica para SIFEN/DNIT. Contingencia offline, KUDE automático, integrado con GestFact.</p>
+      <span class="card-tag">Factura Electrónica</span>
+    </div>
+
+    <div class="card" style="--c:#7B5FE0;">
+      <div class="card-icon">📱</div>
+      <h3>GestFact Móvil</h3>
+      <p>Accedé a tu gestión desde el celular. Sin instalar nada, funciona como app desde el navegador.</p>
+      <span class="card-tag">App Web</span>
+    </div>
+
+    <div class="card" style="--c:#F4A900;">
+      <div class="card-icon">📒</div>
+      <h3>AnotDigi</h3>
+      <p>Anotador digital para registrar servicios desde el celular. Rápido, simple y conectado a GestFact.</p>
+      <span class="card-tag">Productividad</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust">
+  <div class="section-label">Por qué elegirnos</div>
+  <div class="section-title">Números que hablan</div>
+  <div class="trust-items">
+    <div class="trust-item">
+      <div class="trust-num">+40</div>
+      <p>Clientes activos</p>
+    </div>
+    <div class="trust-item">
+      <div class="trust-num">5+</div>
+      <p>Años de experiencia</p>
+    </div>
+    <div class="trust-item">
+      <div class="trust-num">24hs</div>
+      <p>Tiempo de respuesta</p>
+    </div>
+    <div class="trust-item">
+      <div class="trust-num">100%</div>
+      <p>Soporte en español</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contacto">
+  <h2>¿Listo para empezar?</h2>
+  <p>Escribinos y te mostramos cómo funciona en tu negocio — sin costo.</p>
+  <div class="contact-links">
+    <a class="btn-contact btn-wa" href="https://wa.me/595981153477" target="_blank">
+      💬 WhatsApp (0981) 153-477
+    </a>
+    <a class="btn-contact btn-fb" href="https://www.facebook.com/www.IsabSoft.com.py" target="_blank">
+      Facebook IsabSoft
+    </a>
+    <a class="btn-contact btn-mail" href="mailto:carcoragu@gmail.com">
+      ✉ carcoragu@gmail.com
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo">Isab<span style="color:var(--blue-light)">Soft</span></div>
+  <p>© 2026 IsabSoft Soluciones Oportunas — Lambaré, Paraguay</p>
+  <p style="color:#334155;">isabsoft-com-py.github.io</p>
+</footer>
+
+</body>
+</html>
