@@ -542,53 +542,84 @@ footer .foot-cr{font-size:12px;color:#334155;}
 <!-- ══ PLANES ══ -->
 <section class="planes" id="planes">
   <div class="container center">
-    <div class="section-chip">Precios</div>
-    <div class="section-title">Planes para talleres</div>
-    <p class="section-sub">Sin contrato de permanencia. Cancelás cuando querés.</p>
-    <div class="planes-grid">
+    <div class="section-chip">Planes</div>
+    <div class="section-title">Elegí el plan para tu negocio</div>
+    <p class="section-sub">Cada plan se adapta a tu rubro y tamaño.<br>Consultanos para saber cuál te queda mejor.</p>
+    <div class="planes-grid" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr));max-width:1100px;margin-left:auto;margin-right:auto;">
 
       <div class="plan" style="--pc:#1B5FAE;">
         <div class="plan-name">Estándar</div>
-        <div class="plan-price">Gs. 400.000</div>
-        <div class="plan-sub">por mes · o Gs. 200.000 quincenal</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#22A65A;font-weight:600;margin-bottom:12px;">Mensual · quincenal</div>
+        <p style="font-size:13px;color:#475569;line-height:1.6;margin-bottom:14px;text-align:left;border-left:3px solid #1B5FAE;padding-left:10px;">Ideal para <strong>talleres pequeños</strong> que quieren ordenar su negocio sin complicaciones. Un usuario principal, facturación simple.</p>
         <ul class="plan-feats">
           <li>GestFact completo</li>
           <li>GestFact Móvil</li>
           <li>AnotDigi básico</li>
           <li>Soporte WhatsApp</li>
         </ul>
-        <a class="plan-cta" href="https://wa.me/595981153477" target="_blank">Consultar →</a>
+        <a class="plan-cta" href="https://wa.me/595981153477" target="_blank">Consultar precio →</a>
       </div>
 
       <div class="plan featured" style="--pc:#F4A900;">
         <div class="featured-badge">★ Más elegido</div>
         <div class="plan-name">Full</div>
-        <div class="plan-price">Gs. 500.000</div>
-        <div class="plan-sub">por mes · o Gs. 250.000 quincenal</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#22A65A;font-weight:600;margin-bottom:12px;">Mensual · quincenal</div>
+        <p style="font-size:13px;color:#475569;line-height:1.6;margin-bottom:14px;text-align:left;border-left:3px solid #F4A900;padding-left:10px;">Ideal para <strong>talleres con equipo de trabajo</strong>. Necesitás que tus empleados trabajen desde el celular y tener control total del negocio.</p>
         <ul class="plan-feats">
           <li>Todo el Estándar</li>
           <li class="extra">AnotDigi completo</li>
           <li class="extra">Reportes avanzados</li>
           <li class="top">Soporte prioritario</li>
         </ul>
-        <a class="plan-cta" href="https://wa.me/595981153477" target="_blank">Consultar →</a>
+        <a class="plan-cta" href="https://wa.me/595981153477" target="_blank">Consultar precio →</a>
       </div>
 
       <div class="plan" style="--pc:#22A65A;">
         <div class="plan-name">Full + FE</div>
-        <div class="plan-price">Gs. 750.000</div>
-        <div class="plan-sub">por mes · incluye IsabFE</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#22A65A;font-weight:600;margin-bottom:12px;">Mensual · quincenal</div>
+        <p style="font-size:13px;color:#475569;line-height:1.6;margin-bottom:14px;text-align:left;border-left:3px solid #22A65A;padding-left:10px;">Ideal para talleres <strong>obligados a emitir Factura Electrónica</strong>. Gestión + FE + contingencia legal. No perdés un día de facturación.</p>
         <ul class="plan-feats">
           <li>Todo el Full</li>
           <li class="extra">IsabFE incluido</li>
           <li class="extra">Contingencia 72hs</li>
           <li class="extra">KUDE automático</li>
         </ul>
-        <a class="plan-cta" href="https://wa.me/595981153477" target="_blank">Consultar →</a>
+        <a class="plan-cta" href="https://wa.me/595981153477" target="_blank">Consultar precio →</a>
+      </div>
+
+      <div class="plan" style="--pc:#7B5FE0;">
+        <div class="plan-name">Licencia Perpetua</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#7B5FE0;font-weight:600;margin-bottom:12px;">Pago único · sin mensualidades</div>
+        <p style="font-size:13px;color:#475569;line-height:1.6;margin-bottom:14px;text-align:left;border-left:3px solid #7B5FE0;padding-left:10px;">Ideal para negocios que prefieren <strong>invertir una sola vez</strong>. El software es tuyo, sin depender de cuotas mensuales.</p>
+        <ul class="plan-feats">
+          <li>Software en propiedad</li>
+          <li>Actualizaciones incluidas</li>
+          <li class="extra">Sin cuota mensual</li>
+          <li class="top">Soporte según plan</li>
+        </ul>
+        <a class="plan-cta" href="https://wa.me/595981153477" target="_blank">Consultar precio →</a>
       </div>
 
     </div>
-    <p class="planes-nota">¿Otro rubro? Los precios varían según el sistema. <a href="https://wa.me/595981153477" style="color:var(--blue);font-weight:600;">Consultanos sin compromiso →</a></p>
+    <!-- Todos los planes incluyen -->
+    <div style="margin-top:36px;padding:24px 32px;background:#F8FAFC;border-radius:16px;border:1px solid #E2E8F0;">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#475569;margin-bottom:14px;text-align:center;">Todos los planes incluyen</div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:center;">
+        <span style="font-size:13px;color:#334155;">✓ Capacitación inicial</span>
+        <span style="font-size:13px;color:#334155;">✓ Funciona sin internet</span>
+        <span style="font-size:13px;color:#334155;">✓ Tu operación no para aunque caiga WhatsApp, SIFEN o la señal</span>
+        <span style="font-size:13px;color:#334155;">✓ Soporte por WhatsApp</span>
+        <span style="font-size:13px;color:#334155;">✓ Sin contrato de permanencia</span>
+        <span style="font-size:13px;color:#334155;">✓ Hecho en Paraguay</span>
+      </div>
+    </div>
+
+    <p class="planes-nota" style="margin-top:16px;">Los precios se acuerdan según tu rubro y necesidades. Sin sorpresas, sin letra chica.</p>
+
+    <a href="https://wa.me/595981153477" target="_blank" style="display:inline-block;margin-top:24px;background:#22A65A;color:#fff;font-family:'Sora',sans-serif;font-weight:700;font-size:16px;padding:16px 36px;border-radius:99px;text-decoration:none;">
+      💬 Hablanos — te recomendamos el plan que mejor te queda
+    </a>
+
   </div>
 </section>
 
